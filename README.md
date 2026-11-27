@@ -1,0 +1,5 @@
+Name - SURAJ SINGH
+Reg. no.- PCEA24CS165
+Sec - C
+V sem
+RTU roll- 24EPCCS171
